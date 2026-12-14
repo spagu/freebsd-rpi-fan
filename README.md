@@ -1,3 +1,5 @@
+> **This repository has moved.** The code is now in [`drivers/fan` of spagu/freebsd-rpi-drivers](https://github.com/spagu/freebsd-rpi-drivers/tree/main/drivers/fan). New work and releases happen there; this repository stays for its history.
+
 # freebsd-rpi-fan
 
 ![FreeBSD 15.0 tested](https://img.shields.io/badge/FreeBSD%2015.0-tested-2DA44E?style=flat-square&labelColor=1f2328&logo=freebsd&logoColor=white)
